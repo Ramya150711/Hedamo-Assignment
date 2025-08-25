@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop Pro 15",
+    "category": "Laptop",
+    "price": 120000,
+    "image": "/laptop.jpg",
+    "description": "Powerful 15-inch laptop with Intel i7 and 16GB RAM, perfect for professionals.",
+    "features": ["Intel i7", "16GB RAM", "512GB SSD", "15-inch Retina Display"],
+    "reviews": [
+      "Great performance for development!",
+      "Battery lasts long.",
+      "Sleek and lightweight."
+    ],
+    "traceability": ["Manufactured in USA", "Warranty: 1 year", "Serial No: LTP-001"]
+  },
+  {
+    "id": 2,
+    "name": "Smartphone X",
+    "category": "Phone",
+    "price": 70000,
+    "image": "/phone.jpg",
+    "description": "High-end smartphone with OLED display and 5G connectivity.",
+    "features": ["6.5-inch OLED Display", "128GB Storage", "Quad Camera", "5G Support"],
+    "reviews": [
+      "Excellent camera quality.",
+      "Smooth UI.",
+      "Fast charging is impressive."
+    ],
+    "traceability": ["Manufactured in South Korea", "Warranty: 1 year", "Serial No: PHX-002"]
+  },
+  {
+    "id": 3,
+    "name": "Noise-Canceling Headphones",
+    "category": "Headphones",
+    "price": 15000,
+    "image": "/headphones.jpg",
+    "description": "Comfortable wireless headphones with active noise cancellation.",
+    "features": ["Active Noise Cancellation", "Wireless", "20hr Battery", "Comfortable Ear Cups"],
+    "reviews": [
+      "Sound quality is superb.",
+      "Very comfortable for long hours.",
+      "Noise cancellation works perfectly."
+    ],
+    "traceability": ["Manufactured in Germany", "Warranty: 6 months", "Serial No: HPH-003"]
+  },
+  {
+    "id": 4,
+    "name": "Gaming Laptop G5",
+    "category": "Laptop",
+    "price": 150000,
+    "image": "/gaming-laptop.jpg",
+    "description": "High-performance gaming laptop with RTX 3080 GPU for smooth gameplay.",
+    "features": ["Intel i9", "32GB RAM", "1TB SSD", "RTX 3080 GPU"],
+    "reviews": [
+      "Perfect for gaming and streaming.",
+      "High FPS in all games.",
+      "A bit heavy but worth it."
+    ],
+    "traceability": ["Manufactured in USA", "Warranty: 2 years", "Serial No: GLG-004"]
+  },
+  {
+    "id": 5,
+    "name": "Smartphone Y Pro",
+    "category": "Phone",
+    "price": 90000,
+    "image": "/phone2.jpg",
+    "description": "Premium smartphone with AMOLED display and wireless charging support.",
+    "features": ["6.8-inch AMOLED Display", "256GB Storage", "Triple Camera", "Wireless Charging"],
+    "reviews": [
+      "Amazing display.",
+      "Camera captures vivid colors.",
+      "Fast and responsive."
+    ],
+    "traceability": ["Manufactured in China", "Warranty: 1 year", "Serial No: PHY-005"]
+  },
+  {
+    "id": 6,
+    "name": "Wireless Earbuds Z",
+    "category": "Headphones",
+    "price": 8000,
+    "image": "/earbuds.jpg",
+    "description": "Compact wireless earbuds with great sound and touch controls.",
+    "features": ["True Wireless", "Noise Reduction", "15hr Battery", "Touch Controls"],
+    "reviews": [
+      "Compact and easy to carry.",
+      "Sound is crisp and clear.",
+      "Battery life is good."
+    ],
+    "traceability": ["Manufactured in China", "Warranty: 6 months", "Serial No: WEB-006"]
+  }
+]
